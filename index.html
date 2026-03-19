@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calc — Basic Calculator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="wrap">
+    <aside class="hint" aria-hidden="true">keyboard: 0–9, +, -, *, /, Enter, Backspace, Escape</aside>
+    <main class="calc" role="application" aria-label="Calculator">
+      <div class="display-wrap">
+        <output class="display" id="display" for="calc-buttons" aria-live="polite">0</output>
+      </div>
+      <div class="buttons" id="calc-buttons">
+        <button type="button" class="btn fn" data-action="clear" aria-label="Clear">C</button>
+        <button type="button" class="btn fn" data-action="toggle" aria-label="Toggle sign">±</button>
+        <button type="button" class="btn fn" data-action="percent" aria-label="Percent">%</button>
+        <button type="button" class="btn op" data-action="operator" data-value="/" aria-label="Divide">÷</button>
+
+        <button type="button" class="btn num" data-action="digit" data-value="7">7</button>
+        <button type="button" class="btn num" data-action="digit" data-value="8">8</button>
+        <button type="button" class="btn num" data-action="digit" data-value="9">9</button>
+        <button type="button" class="btn op" data-action="operator" data-value="*" aria-label="Multiply">×</button>
+
+        <button type="button" class="btn num" data-action="digit" data-value="4">4</button>
+        <button type="button" class="btn num" data-action="digit" data-value="5">5</button>
+        <button type="button" class="btn num" data-action="digit" data-value="6">6</button>
+        <button type="button" class="btn op" data-action="operator" data-value="-" aria-label="Subtract">−</button>
+
+        <button type="button" class="btn num" data-action="digit" data-value="1">1</button>
+        <button type="button" class="btn num" data-action="digit" data-value="2">2</button>
+        <button type="button" class="btn num" data-action="digit" data-value="3">3</button>
+        <button type="button" class="btn op" data-action="operator" data-value="+" aria-label="Add">+</button>
+
+        <button type="button" class="btn num wide" data-action="digit" data-value="0">0</button>
+        <button type="button" class="btn num" data-action="decimal" aria-label="Decimal point">.</button>
+        <button type="button" class="btn eq" data-action="equals" aria-label="Equals">=</button>
+      </div>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
